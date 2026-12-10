@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Priyadharshini E – Instructional Designer and Educator</title>
+<meta name="claude:search" content="Classic, elegant personal portfolio for Priyadharshini E, an instructional designer, e-learning developer and engineering educator. Navy sidebar with contact details beside a serif-set page covering profile, career history, work samples, expertise and education. Similar to a formal CV website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBFAF7;--ink:#1E2A3A;--mute:#5E6877;--line:#DAD6CB;--navy:#14213D;--on-navy:#F1EDE2;--gold:#B08D3C;--side-mute:#B7BFCE;
+--serif:'Playfair Display',Georgia,'Times New Roman',serif;--sans:'Source Sans 3',Georgia,sans-serif;
+box-sizing:border-box;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10141C;--ink:#E7E4DB;--mute:#A4ABB8;--line:#2A3242;--navy:#0A0E16;--on-navy:#F1EDE2;--gold:#D2AE5B;--side-mute:#9AA3B5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10141C;--ink:#E7E4DB;--mute:#A4ABB8;--line:#2A3242;--navy:#0A0E16;--on-navy:#F1EDE2;--gold:#D2AE5B;--side-mute:#9AA3B5;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.1rem/1.7 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.layout{display:grid;grid-template-columns:330px 1fr;min-height:100vh}
+aside{background:var(--navy);color:var(--on-navy);padding:calc(56px + env(safe-area-inset-top,0px)) 36px 48px}
+.side{position:sticky;top:48px}
+.mono{width:84px;height:84px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font:500 2rem var(--serif);color:var(--gold);margin-bottom:28px}
+aside h1{font:700 2.1rem/1.15 var(--serif);margin:0 0 10px}
+.tag{font:italic 500 1.1rem/1.4 var(--serif);color:var(--gold);margin:0 0 32px}
+aside hr{border:0;border-top:1px solid rgba(241,237,226,.25);margin:0 0 24px}
+aside p{margin:0 0 18px;font-size:1rem;color:var(--side-mute);line-height:1.5}
+aside p b{display:block;color:var(--on-navy);font-weight:600}
+aside a{text-decoration:none;border-bottom:1px solid rgba(241,237,226,.3);word-break:break-all}
+aside a:hover{color:var(--gold);border-color:var(--gold)}
+main{padding:calc(56px + env(safe-area-inset-top,0px)) clamp(24px,6vw,80px) calc(56px + env(safe-area-inset-bottom,0px));max-width:860px}
+section{margin:0 0 64px}
+h2{font:700 1.9rem var(--serif);margin:0 0 6px}
+h2+i{display:block;width:56px;height:3px;background:var(--gold);margin:0 0 28px}
+.intro{font:500 clamp(1.35rem,3vw,1.75rem)/1.5 var(--serif);margin:0}
+.job{display:grid;grid-template-columns:150px 1fr;gap:8px 32px;padding:0 0 36px;margin:0 0 36px;border-bottom:1px solid var(--line)}
+.job:last-child{border:0;margin:0;padding:0}
+.job time{color:var(--gold);font-weight:600;font-size:.98rem;padding-top:6px}
+.job h3{font:700 1.35rem/1.3 var(--serif);margin:0}
+.job .org{margin:2px 0 12px;color:var(--mute);font-style:italic}
+.job ul{margin:0;padding-left:1.1em}
+.job li{margin:0 0 6px}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:200px 1fr;gap:4px 28px;padding:16px 0;border-top:1px solid var(--line)}
+dl div:last-child{border-bottom:1px solid var(--line)}
+dt{font:700 1.05rem var(--serif)}
+dd{margin:0;color:var(--mute)}
+.edu{display:grid;grid-template-columns:150px 1fr;gap:4px 32px;margin:0 0 24px}
+.edu time{color:var(--gold);font-weight:600}
+.edu h3{font:700 1.2rem var(--serif);margin:0}
+.edu p{margin:0;color:var(--mute)}
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-top:3px solid var(--gold);padding:24px;background:var(--bg)}
+.card .kind{font:600 .8rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.card h3{font:700 1.3rem/1.3 var(--serif);margin:0 0 12px}
+.card p{margin:0 0 16px;font-size:1rem;line-height:1.6}
+.card .meta{color:var(--mute);font-size:.92rem;margin:0 0 20px;margin-top:auto}
+.btn{align-self:flex-start;display:inline-block;background:var(--gold);color:var(--navy);font:600 1rem var(--sans);text-decoration:none;padding:10px 22px;border:2px solid var(--gold)}
+.btn:hover{background:transparent;color:var(--gold)}
+.docs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.btn2{display:inline-block;color:var(--ink);font:600 .92rem var(--sans);text-decoration:none;padding:6px 14px;border:1px solid var(--gold)}
+.btn2:hover{background:var(--gold);color:var(--navy)}
+section{scroll-margin-top:72px}
+.topnav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:16px;z-index:20;display:flex;gap:2px;padding:4px;background:var(--bg);border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.topnav a{text-decoration:none;font:600 .92rem var(--sans);color:var(--ink);padding:6px 12px;white-space:nowrap;border-bottom:2px solid transparent}
+.topnav a:hover{color:var(--gold)}
+.topnav a[aria-current="true"]{color:var(--gold);border-bottom-color:var(--gold)}
+@media (max-width:860px){body{padding-top:calc(48px + env(safe-area-inset-top,0px))}.topnav{top:0;left:0;right:0;padding:calc(6px + env(safe-area-inset-top,0px)) 8px 0;border-width:0 0 1px;overflow-x:auto;box-shadow:none}aside{padding-top:32px!important}}
+@media print{.topnav{display:none}}
+footer{color:var(--mute);font-size:.9rem;border-top:1px solid var(--line);padding-top:20px}
+@media (max-width:860px){.layout{grid-template-columns:1fr}.side{position:static}aside{padding:calc(40px + env(safe-area-inset-top,0px)) 24px 32px}.job,.edu,dl div{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Jump to section"><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#work-samples">Work Samples</a><a href="#expertise">Expertise</a><a href="#education">Education</a></nav>
+<div class="layout">
+<aside><div class="side">
+<div class="mono" aria-hidden="true">PE</div>
+<h1>Priyadharshini E</h1>
+<p class="tag">Instructional Designer, E-Learning Developer, Educator</p>
+<hr>
+<p><b>Location</b>Erode, Tamilnadu</p>
+<p><b>Email</b><a href="mailto:novewingspriya@gmail.com">novewingspriya@gmail.com</a></p>
+<p><b>Phone</b><a href="tel:+917904457039">+91 79044 57039</a></p>
+<p><b>LinkedIn</b><a href="https://www.linkedin.com/in/priyaeswar/" target="_blank" rel="noopener">View LinkedIn profile</a></p>
+</div></aside>
+
+<main>
+<section id="profile">
+<h2>Profile</h2><i></i>
+<p class="intro">Academic leader and instructional designer, shaping learning in engineering education and corporate e-learning.</p>
+<p>I currently lead the Department of Biomedical Engineering, guiding faculty, curriculum and student outcomes. Earlier, I designed interactive e-learning courses in Articulate and Captivate and taught undergraduate engineering for nearly five years. I combine learning design, assessment, mentoring and team leadership to deliver engaging, outcome-driven learning.</p>
+</section>
+
+<section id="experience">
+<h2>Experience</h2><i></i>
+<article class="job"><time>July 2024 – Present</time><div>
+<h3>Head of the Department, Biomedical Engineering</h3><p class="org">Surya Engineering College, Erode</p>
+<ul><li>Lead the department, managing academic planning, faculty allocation, timetables and daily operations.</li>
+<li>Oversee curriculum delivery and review course plans, teaching methods and assessments against learning outcomes.</li>
+<li>Mentor faculty through classroom observation, feedback and guidance on effective teaching.</li>
+<li>Coordinate internal exams, evaluation schedules and result analysis to track student performance.</li>
+<li>Guide student projects, internships and career development.</li>
+<li>Prepare reports and documentation for accreditation, audits and college management.</li>
+<li>Work with the principal, faculty, industry partners and parents toward department goals.</li></ul></div></article>
+
+<article class="job"><time>Jan 2022 – May 2024</time><div>
+<h3>Instructional Designer</h3><p class="org">Edufic Digital, Chennai</p>
+<ul><li>Designed and developed interactive e-learning courses in Articulate and Captivate.</li>
+<li>Worked with subject matter experts to turn learning needs into effective solutions.</li>
+<li>Wrote learning objectives and storyboards mapped to measurable outcomes.</li>
+<li>Built scenario-based activities, knowledge checks and quizzes to boost engagement and retention.</li>
+<li>Structured content with ADDIE and Bloom’s Taxonomy, from analysis through delivery.</li>
+<li>Tested courses for functionality and LMS compatibility before launch.</li>
+<li>Ran quality reviews to confirm accuracy and instructional effectiveness.</li></ul></div></article>
+
+<article class="job"><time>Aug 2015 – Apr 2020</time><div>
+<h3>Assistant Professor</h3><p class="org">KSR College of Technology, Nammakal</p>
+<ul><li>Designed and delivered Mechatronics courses through lectures, demonstrations and hands-on labs.</li>
+<li>Prepared lesson plans, materials, presentations and assignments aligned with the syllabus.</li>
+<li>Created and evaluated tests, lab exams and project assessments, with constructive feedback.</li>
+<li>Mentored students on projects and advised them on higher studies and careers.</li>
+<li>Researched Image Processing and presented findings at national conferences.</li>
+<li>Supported exam duties, student events and academic coordination.</li></ul></div></article>
+</section>
+
+<section id="work-samples">
+<h2>Work Samples</h2><i></i>
+<div class="samples">
+<article class="card">
+<p class="kind">Soft skills course</p>
+<h3>Feedback That Works</h3>
+<p>A 20-minute, nine-module course on giving and receiving feedback. Learners explore reinforcing and developmental feedback, six core principles and the SBI+ model (Situation, Behaviour, Impact, Next steps), then practise in a manager scenario with two decisions. A five-question knowledge check leads to a printable certificate of completion.</p>
+<p class="meta">Interactive slides · Scenario practice · Quiz · Certificate</p>
+<div class="docs"><a class="btn2" href="https://docs.google.com/document/d/1y8x_AMee-ObfSLCtzwqSHg6kpEc7UEcY/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Storyboard<span style="position:absolute;left:-9999px"> – Feedback That Works (opens in a new tab)</span></a><a class="btn2" href="https://docs.google.com/document/d/1QU6wMGFUNWeI6G6jr06Z1XCWrZBNd6Qy/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Design document<span style="position:absolute;left:-9999px"> – Feedback That Works (opens in a new tab)</span></a><a class="btn2" href="https://docs.google.com/document/d/18b9Cac-TDiw1--rZK9aWAsNcgvepu8wI/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Job aid<span style="position:absolute;left:-9999px"> – Feedback That Works (opens in a new tab)</span></a></div>
+<a class="btn" href="https://novewingspriya.github.io/Feedback/feedback-elearning-course" target="_blank" rel="noopener">Launch sample<span class="sr" style="position:absolute;left:-9999px"> – Feedback That Works (opens in a new tab)</span></a>
+</article>
+<article class="card">
+<p class="kind">Game-based learning</p>
+<h3>FinCity Defenders</h3>
+<p>A compliance game on financial crime prevention in which learners defend FinCity through five missions: KYC checks, sorting transactions for anti-money-laundering red flags, spotting phishing signs, an ethics scenario and a final matching boss round. XP, lives and badges keep the stakes and motivation high.</p>
+<p class="meta">5 missions · XP, lives and badges · Compliance training</p>
+<div class="docs"><a class="btn2" href="https://docs.google.com/document/d/137mrcDysbzOPFGdijR2CJLJFeVUmMvFb/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Storyboard<span style="position:absolute;left:-9999px"> – FinCity Defenders (opens in a new tab)</span></a><a class="btn2" href="https://docs.google.com/document/d/1spkatZq0gvaGyyS6qvHYFBrHf_bY_-cP/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Design document<span style="position:absolute;left:-9999px"> – FinCity Defenders (opens in a new tab)</span></a><a class="btn2" href="https://docs.google.com/document/d/1oSpCPtl7Py9w6_8sYgRi7mfEwLE-jJOu/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Job aid<span style="position:absolute;left:-9999px"> – FinCity Defenders (opens in a new tab)</span></a></div>
+<a class="btn" href="https://novewingspriya.github.io/Game-based/FinCity%20Defenders%20%E2%80%93%20Financial%20Crime%20Prevention%20Game" target="_blank" rel="noopener">Launch sample<span class="sr" style="position:absolute;left:-9999px"> – FinCity Defenders (opens in a new tab)</span></a>
+</article>
+<article class="card">
+<p class="kind">Software simulation</p>
+<h3>Submit an Expense Report in ClearSpend</h3>
+<p>A hands-on simulation that teaches learners to claim a $42.60 taxi fare in five steps. It follows a View, Try, Test progression: watch an animated demo, repeat the steps with up to three hints, then complete the task from memory against the clock. Wrong clicks and time are tracked, and each mode unlocks the next.</p>
+<p class="meta">View · Try · Test modes · Hints · Timed assessment</p>
+<div class="docs"><a class="btn2" href="https://docs.google.com/document/d/1w3spZ330IPYry763hiHmfE4RTgvdc0SE/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Storyboard<span style="position:absolute;left:-9999px"> – ClearSpend simulation (opens in a new tab)</span></a><a class="btn2" href="https://docs.google.com/document/d/1Kh6UPEbROd2nJrjSv5H52IVn-z3yMzmY/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Design document<span style="position:absolute;left:-9999px"> – ClearSpend simulation (opens in a new tab)</span></a><a class="btn2" href="https://docs.google.com/document/d/1HczV038Zcf-A3A4KxnNnhx3mCgON90NY/edit?usp=drive_link&amp;ouid=101188270407292525519&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Job aid<span style="position:absolute;left:-9999px"> – ClearSpend simulation (opens in a new tab)</span></a></div>
+<a class="btn" href="https://novewingspriya.github.io/Simulation/expense-report-simulation" target="_blank" rel="noopener">Launch sample<span class="sr" style="position:absolute;left:-9999px"> – ClearSpend simulation (opens in a new tab)</span></a>
+</article>
+</div>
+</section>
+
+<section id="expertise">
+<h2>Expertise</h2><i></i>
+<dl>
+<div><dt>Instructional design</dt><dd>ADDIE, SAM, Bloom’s Taxonomy, learning needs analysis, learning objectives, storyboarding, scenario-based learning, microlearning, blended learning, assessment and quiz design</dd></div>
+<div><dt>Teaching and facilitation</dt><dd>Curriculum development, lesson planning, course delivery, outcome-based education, student mentoring, academic advising, learner engagement, presentation skills</dd></div>
+<div><dt>Academic leadership</dt><dd>Department management, faculty mentoring and evaluation, timetable and workload planning, accreditation and quality documentation, stakeholder communication</dd></div>
+<div><dt>E-learning tools and LMS</dt><dd>Articulate 360 and Rise, Adobe Captivate, Cornerstone LMS, SCORM, course publishing and testing</dd></div>
+<div><dt>Evaluation and quality</dt><dd>Quality assurance review, Kirkpatrick evaluation model, learner feedback analysis, content accuracy review</dd></div>
+<div><dt>Collaboration and research</dt><dd>SME collaboration, technical writing, project guidance, image processing research</dd></div>
+<div><dt>Software</dt><dd>Microsoft Word, Excel, PowerPoint</dd></div>
+</dl>
+</section>
+
+<section id="education">
+<h2>Education</h2><i></i>
+<div class="edu"><time>2012 – 2014</time><div><h3>M.E. in Applied Electronics</h3><p>KSR College of Technology, Anna University, Chennai · CGPA 7.9</p></div></div>
+<div class="edu"><time>2008 – 2012</time><div><h3>B.E. in Biomedical Engineering</h3><p>Velalar College of Engineering and Technology, Anna University, Chennai · CGPA 8.6</p></div></div>
+</section>
+<footer>© Priyadharshini E</footer>
+</main>
+</div>
+<script>
+(function(){
+var links=document.querySelectorAll('.topnav a'),map={};
+links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+function set(id){links.forEach(function(a){a.removeAttribute('aria-current')});if(map[id])map[id].setAttribute('aria-current','true')}
+if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)set(e.target.id)})},{rootMargin:'-20% 0px -70% 0px'});
+document.querySelectorAll('main section').forEach(function(x){io.observe(x)});
+})();
+</script>
+</body>
+</html>
